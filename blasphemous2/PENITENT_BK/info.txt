@@ -1,0 +1,6 @@
+{
+  "id": "PENITENT_BK",
+  "name": "Dark with PLum color",
+  "author": "SexyRice",
+  "version": "1.0.0"
+}
